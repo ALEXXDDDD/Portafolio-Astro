@@ -1,0 +1,121 @@
+---
+import "./../../../src/styles/global.css";
+import Header from './../header/header.astro';
+---
+
+<Header />  
+  <!-- Sobre mí -->
+  <section id="sobre-mi" class="py-16 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="flex justify-center">
+        <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?w=500" alt="Foto de Alex"
+             class="w-72 h-72 object-cover rounded-2xl shadow-xl border-4 border-green-500 hover:scale-105 transition" />
+      </div>
+      <div class="text-center md:text-left">
+        <h2 class="text-4xl font-extrabold text-green-700 mb-6">Sobre mí</h2>
+        <p class="text-gray-700 text-lg leading-relaxed">
+          ¡Hola! Soy <span class="font-semibold">Alex</span>, un apasionado del 
+          <span class="text-green-600 font-medium">diseño web</span> 
+          y el <span class="text-green-600 font-medium">desarrollo frontend</span>.  
+          Me especializo en crear sitios <span class="underline decoration-green-500">modernos</span>, 
+          <span class="underline decoration-green-500">responsivos</span> y 
+          <span class="underline decoration-green-500">accesibles</span>.
+        </p>
+        <button class="mt-6 px-6 py-3 bg-green-600 text-white font-semibold rounded-lg shadow-md hover:bg-green-700 transition">
+          Conóceme más
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Card de habilidades -->
+  <div class="max-w-md mx-auto bg-gray-800 text-white rounded-2xl shadow-lg overflow-hidden mt-12">
+    <div class="p-6 text-center">
+      <h3 class="text-2xl font-bold mb-4">Lenguajes que uso</h3>
+      <div class="space-y-4">
+        <div class="flex justify-between border-b border-gray-700 pb-2">
+          <span>HTML</span><span>50%</span>
+        </div>
+        <div class="flex justify-between border-b border-gray-700 pb-2">
+          <span>JavaScript</span><span>30%</span>
+        </div>
+        <div class="flex justify-between">
+          <span>CSS</span><span>20%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Proyectos -->
+  <section id="proyectos" class="py-16">
+    <div class="max-w-6xl mx-auto text-center px-6">
+      <h2 class="text-3xl font-bold text-green-700 mb-10">Frameworks que uso y mi portafolio</h2>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition">
+          <h3 class="text-xl font-semibold mb-3">Página en Angular</h3>
+          <img src="https://raw.githubusercontent.com/Klerith/mas-talento/refs/heads/main/angular/angular-logo.png" alt="Angular" class="mx-auto h-24 mb-4">
+          <p class="text-gray-600 mb-4">Diseño y desarrollo de páginas con el framework Angular.</p>
+          <button class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700" ><a href="https://libreriajazmin-9710b.web.app/home">Ver más</a></button>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition">
+          <h3 class="text-xl font-semibold mb-3">Portafolio Fotográfico</h3>
+          <img src="./img/portafolio.png" alt="Portafolio" class="mx-auto h-24 mb-4">
+          <p class="text-gray-600 mb-4">Galería interactiva para un fotógrafo profesional.</p>
+        
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition">
+          <h3 class="text-xl font-semibold mb-3">Desarrollo de Backend</h3>
+          <img src="./../img/net 8.png" alt=".NET" class="mx-auto h-24 mb-4">
+          <p class="text-gray-600 mb-4">Diseño y desarrollo de backend con C#.</p>
+          <button class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700"><a href="https://alexiswww-001-site1.ntempurl.com/swagger/index.html">Abrir menú</a></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-16 bg-gray-100">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-green-700 mb-6">Contacto</h2>
+      <p class="text-gray-700 mb-10">
+        Puedes escribirme a 
+        <a href="mailto:alex@email.com" class="text-green-600 font-semibold hover:underline">alex@email.com</a>
+        o encontrarme en redes sociales.
+      </p>
+      <div class="flex flex-wrap justify-center gap-10">
+        <a href="https://www.facebook.com/AlexSuhasna?mibextid=ZbWKwL" target="_blank" class="group">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Logo_de_Facebook.png"
+               class="w-20 h-20 mx-auto rounded-full shadow-md group-hover:scale-110 transition" alt="Facebook">
+          <h5 class="mt-3 text-blue-600 font-semibold">Facebook</h5>
+        </a>
+        <a href="https://www.tiktok.com/@alexf916?_t=ZS-90MbjPys1cV&_r=1" target="_blank" class="group">
+          <img src="https://m.media-amazon.com/images/I/41b3zsiq4pL.png"
+               class="w-20 h-20 mx-auto rounded-full shadow-md group-hover:scale-110 transition" alt="TikTok">
+          <h5 class="mt-3 text-gray-700 font-semibold">TikTok</h5>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-600 text-white text-center py-4">
+    &copy; 2024 Alex · Todos los derechos reservados.
+  </footer>
+
+  <!-- Animación del carrusel -->
+  <style>
+    @keyframes slide {
+      0%, 33% { transform: translateX(0); }
+      33.1%, 66% { transform: translateX(-100%); }
+      66.1%, 100% { transform: translateX(-200%); }
+    }
+    .animate-slide {
+      width: 300%;
+      animation: slide 15s infinite;
+    }
+  </style>
+
+</body>
+</html>
